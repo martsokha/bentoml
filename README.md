@@ -33,7 +33,7 @@ Add the dependency:
 
 ```toml
 [dependencies]
-bentoml = "0.6"
+bentoml = "0.7"
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
 serde = { version = "1", features = ["derive"] }
 ```

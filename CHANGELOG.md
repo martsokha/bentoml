@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.7.0] - 2026-12-07
+
+### Changed
+
+- **Breaking:** `jiff` is upgraded from 0.2 to 1.1. The `TaskInfo` timestamps
+  (`created_at`, `executed_at`, `completed_at`) are `jiff` types, so code that names
+  or converts them must use `jiff` 1.x as well.
+
 ## [0.6.0] - 2026-10-25
 
 ### Added
@@ -239,7 +247,8 @@ Initial release.
 - `Streaming` trait (feature `stream`): `stream` returns a `ByteStream`.
 - `rustls-tls` (default), `native-tls`, `stream`, and `tracing` feature flags.
 
-[unreleased]: https://github.com/martsokha/bentoml/compare/v0.6.0...HEAD
+[unreleased]: https://github.com/martsokha/bentoml/compare/v0.7.0...HEAD
+[0.7.0]: https://github.com/martsokha/bentoml/compare/v0.6.0...v0.7.0
 [0.6.0]: https://github.com/martsokha/bentoml/compare/v0.5.0...v0.6.0
 [0.5.0]: https://github.com/martsokha/bentoml/compare/v0.4.0...v0.5.0
 [0.4.0]: https://github.com/martsokha/bentoml/compare/v0.3.0...v0.4.0
